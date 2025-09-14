@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="Tourist Guide System + Database/TouristGuideSystem/src"/>
+	<classpathentry kind="src" path="TRIP IT/src"/>
+	<classpathentry kind="lib" path="Tourist Guide System + Database/TouristGuideSystem/WebContent/WEB-INF/lib/commons-dbcp-1.4.jar"/>
+	<classpathentry kind="lib" path="Tourist Guide System + Database/TouristGuideSystem/WebContent/WEB-INF/lib/commons-fileupload-1.2.2.jar"/>
+	<classpathentry kind="lib" path="Tourist Guide System + Database/TouristGuideSystem/WebContent/WEB-INF/lib/commons-io-2.4.jar"/>
+	<classpathentry kind="lib" path="Tourist Guide System + Database/TouristGuideSystem/WebContent/WEB-INF/lib/commons-pool-1.5.4.jar"/>
+	<classpathentry kind="lib" path="Tourist Guide System + Database/TouristGuideSystem/WebContent/WEB-INF/lib/mysql-connector-java-8.0.11.jar"/>
+	<classpathentry kind="output" path="TRIP IT/bin"/>
+</classpath>
